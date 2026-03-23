@@ -132,4 +132,16 @@ body {
     text-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
 }
 
+.descricao {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.descricao p {
+    max-width: 900px;
+    margin: 0 auto 1.5rem;
+    font-size: 1.2rem;
+    color: #cccccc;
+    line-height: 1.8;
+}
 
