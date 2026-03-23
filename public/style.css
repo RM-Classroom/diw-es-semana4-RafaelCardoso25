@@ -88,5 +88,33 @@ body {
     padding: 0.8rem 1.5rem;
 }
 
+.navegacao {
+    background: linear-gradient(135deg, #385a7b, #273746);
+}
+
+.premium {
+    background: linear-gradient(45deg, #f9b533, #b8860b);
+    box-shadow: 0 4px 15px rgba(249, 181, 51, 0.4);
+}
+
+.premium:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+    box-shadow: 0 6px 20px #b8860b;
+    transition: ease 0.3s;
+}
+
+.login {
+    background: linear-gradient(45deg, #0fb8ff, #0c3c8b);
+    box-shadow: 0 4px 15px rgba(15, 184, 255, 0.35);
+}
+
+.login:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+    box-shadow: 0 6px 20px rgba(27, 117, 255, 0.6);
+    transition: ease 0.3s;
+}
+
 
 

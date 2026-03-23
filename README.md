@@ -12,7 +12,7 @@ Nessa atividade, você deverá montar a página inicial do projeto escolhido, a 
 - Nome: Rafael Abi-Saber Cardoso
 - Matricula: 924708
 - Proposta de projeto escolhida: Site de testes de jogos em desenvolvimento.
-- Breve descrição sobre seu projeto: Criar um site de testes para jogos, os jogos que estao la vao ficar abertos para testes, o que a pessoa precisa fazer é acessar o site, entrar no jogo que ela gostaria de testar e preencher um cadastro para ver se ela esta apta a testar aquele jogo ou não.
+- Breve descrição sobre seu projeto: Criar um site de testes para jogos, as empresas colocam os jogos delas no site para que as pessoas possam testa-lo, o que a pessoa precisa fazer é acessar o site, entrar no jogo que ela gostaria de testar e preencher um cadastro para ver se ela esta apta a testar aquele jogo ou não.
 
 
 ## Print do(s) wireframe(s) criado
