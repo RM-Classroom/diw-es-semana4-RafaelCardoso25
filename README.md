@@ -9,16 +9,17 @@ Nessa atividade, você deverá montar a página inicial do projeto escolhido, a 
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
-- Proposta de projeto escolhida:
-- Breve descrição sobre seu projeto:
+- Nome: Rafael Abi-Saber Cardoso
+- Matricula: 924708
+- Proposta de projeto escolhida: Site de testes de jogos em desenvolvimento.
+- Breve descrição sobre seu projeto: Criar um site de testes para jogos, os jogos que estao la vao ficar abertos para testes, o que a pessoa precisa fazer é acessar o site, entrar no jogo que ela gostaria de testar e preencher um cadastro para ver se ela esta apta a testar aquele jogo ou não.
 
 
 ## Print do(s) wireframe(s) criado
 > Sugestão, use o Excalidraw para isso. Utilize esse [template básico](https://excalidraw.com/#json=LU-8hwcQEwzk11FwO8Opo,qPU9K6cNUEzlXzwOuKMIlQ) para você começar. 
 
 <<  COLOQUE A IMAGEM AQUI >>
+![print](wireframe.png)
 
 
 
